@@ -139,7 +139,6 @@ jobs:
           docker push "$IMAGE:latest"
 
   deploy:
-    if: false 
     name: Deploy to Container Apps
     needs: image
     runs-on: ubuntu-latest
