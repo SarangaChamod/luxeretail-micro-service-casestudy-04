@@ -29,8 +29,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ACR_NAME: luxeretail
-  ACR_LOGIN_SERVER: luxeretail.azurecr.io
+  ACR_NAME: luxeretails
+  ACR_LOGIN_SERVER: luxeretails.azurecr.io
   RESOURCE_GROUP: EEI6369
 
 jobs:
@@ -98,7 +98,7 @@ jobs:
       matrix:
         service: [api-gateway, product-service, inventory-service, order-service]
     env:
-      IMAGE: luxeretail.azurecr.io/${{ matrix.service }}
+      IMAGE: luxeretails.azurecr.io/${{ matrix.service }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
